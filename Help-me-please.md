@@ -46,6 +46,8 @@ So I hope you can help me here out dude, this is driving me nuts!
 
 Thanx in advance.
 
+Please contact me through k.voordetelefoon@gmail.com
+
 KR,
 
 agile_tester
